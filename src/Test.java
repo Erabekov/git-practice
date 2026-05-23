@@ -3,5 +3,9 @@ public class Test {
         System.out.println("Hello, Era!");
 
         System.out.println("Version 2");
+
+        Cat cat = new Cat();
+        cat.name = "Duman";
+        cat.jump();
     }
 }
